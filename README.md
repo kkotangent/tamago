@@ -6,8 +6,8 @@ Functionality includes date/time, timer, stopwatch, countdown, and noise visuali
 
 ps. tamago is japanese for egg
 
-![tamago unrouted pcb 3d](images/tamago-unrouted-pcb-3d.png)
-![unrouted pcb diagram](images/tamago-unrouted-pcb.png)
+![3d](images/3d.png)
+![pcb](images/pcb.png)
 ![tamago schematic finished!](images/tamago-schematic-finished.png)
 
 ## bill of materials
